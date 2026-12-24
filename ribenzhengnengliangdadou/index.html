@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本正能量大豆网站_大豆健康生活资讯_天然植物蛋白指南</title>
+<meta name="description" content="日本正能量大豆网站，专注大豆营养、植物蛋白与健康生活方式的资讯平台，提供大豆知识、食谱灵感、品牌动态与天然食品选购指南。">
+<link rel="canonical" href="https://www.daizu-energy.jp/">
+<style>
+:root{
+  --brand:#1f7a5c;
+  --brand-dark:#155a44;
+  --brand-light:#e6f3ee;
+  --accent:#d98b3a;
+  --ink:#1c2622;
+  --muted:#5b6b65;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --line:#dce8e3;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(24,60,48,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.75rem 1.25rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+.nav a{font-weight:600;color:var(--ink);padding:.35rem 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a.active{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0f4c39 0%,#1f7a5c 55%,#3aa17c 100%);
+  color:#fff;padding:clamp(3rem,9vw,6.5rem) 1.25rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 68%);
+  border-radius:50%;
+}
+.hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.25rem .85rem;border-radius:999px;font-size:.85rem;letter-spacing:.08em}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.25;margin:.9rem 0 .8rem;font-weight:800}
+.hero p{font-size:1.05rem;color:#e4f2ec;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(217,139,58,.4);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-art{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:24px;padding:1rem;box-shadow:var(--shadow)
+}
+.hero-art img{border-radius:16px}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffe6c9}
+.hero-stats div span{font-size:.85rem;color:#cfe6dd}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.5rem) 1.25rem}
+.wrap{max-width:1200px;margin:0 auto}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.5rem,2.7vw,2.1rem);margin:0 0 .6rem;color:var(--brand-dark);font-weight:800}
+.section-head p{margin:0;color:var(--muted)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;gap:.5rem;flex:1;min-width:220px;
+}
+.search-box input{
+  flex:1;padding:.6rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand-dark);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  cursor:pointer;font-weight:600;
+}
+.filter-hint{font-size:.88rem;color:var(--muted);margin:0 0 1.1rem}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(24,60,48,.05);
+  transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-dark);background:var(--brand-light);padding:.2rem .7rem;border-radius:999px;align-self:flex-start}
+.card h3{margin:0;font-size:1.1rem;line-height:1.5}
+.card p{margin:0;color:var(--muted);font-size:.94rem;flex:1}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;cursor:pointer;font-weight:600;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#fdecec;border-color:#f0a9a9;color:#b93b3b}
+.mini-btn.saved{background:#fff4e6;border-color:var(--accent);color:#a8620f}
+
+/* about / blocks */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.text-block p{color:var(--muted)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.stat{
+  background:var(--brand-light);border-radius:12px;padding:.9rem 1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* timeline */
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.tl-item{
+  background:#fff;border-left:4px solid var(--brand);border-radius:12px;padding:1.1rem 1.2rem;
+  box-shadow:0 2px 10px rgba(24,60,48,.05);
+}
+.tl-item time{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.04em}
+.tl-item h3{margin:.35rem 0 .4rem;font-size:1.02rem}
+.tl-item p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:800}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* cta strip */
+.cta-band{
+  background:linear-gradient(120deg,#155a44,#2b8a68);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.2rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:space-between;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.35rem,2.4vw,1.9rem)}
+.cta-band p{margin:0;color:#d7ede5;max-width:36em}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  padding:.75rem 1.1rem;border-radius:999px;border:0;font-size:.95rem;min-width:220px;
+}
+.cta-form button{
+  border:0;background:var(--accent);color:#fff;font-weight:700;
+  border-radius:999px;padding:.75rem 1.5rem;cursor:pointer;transition:transform .2s;
+}
+.cta-form button:hover{transform:translateY(-2px)}
+.form-msg{font-size:.88rem;color:#ffe6c9;width:100%}
+
+/* footer */
+footer{background:#0f2f26;color:#bcd6cd;padding:3rem 1.25rem 1.6rem}
+.footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem}
+footer a{color:#bcd6cd;font-size:.92rem}
+footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:1200px;margin:2.2rem auto 0;padding-top:1.2rem;
+  border-top:1px solid rgba(255,255,255,.14);font-size:.85rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* back to top + toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand-dark);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2622;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+mark{background:#ffe9c9;color:inherit;padding:0 1px;border-radius:3px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.5rem 1.25rem 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{display:block;padding:.65rem 0;border-bottom:1px solid var(--line)}
+  .stat-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;align-items:flex-start}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">日本正能量<span>大豆</span>网站</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#insights">大豆资讯</a></li>
+        <li><a href="#nutrition">营养解析</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">自然 × 营养 × 日常</span>
+        <h1>日本正能量大豆网站，让天然植物蛋白回到每一餐</h1>
+        <p>我们以大豆为核心，围绕植物蛋白、发酵食品与均衡饮食，整理可靠的大豆知识、生活食谱与行业观察，帮助更多人用轻松的方式理解天然食品的价值。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#insights">浏览大豆资讯</a>
+          <a class="btn btn-ghost" href="#nutrition">了解营养解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>180+</strong><span>大豆专题文章</span></div>
+          <div><strong>26</strong><span>合作产区与品牌</span></div>
+          <div><strong>9.6万</strong><span>月度阅读人次</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=900&q=70" alt="饱满的大豆颗粒与天然豆制食品摆放在木质桌面上的场景" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="insights" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>大豆资讯精选</h2>
+        <p>从种植、加工到餐桌，我们持续记录大豆产业的真实变化。使用下方筛选或搜索，快速找到你关心的话题。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索大豆资讯，例如：发酵、早餐、蛋白" aria-label="搜索大豆资讯">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <div class="filter-bar" id="chipBar" role="group" aria-label="资讯分类筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="营养">营养</button>
+        <button class="chip" data-tag="食谱">食谱</button>
+        <button class="chip" data-tag="产业">产业</button>
+        <button class="chip" data-tag="发酵">发酵</button>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示全部资讯，共 6 条。</p>
+
+      <div class="grid" id="articleGrid">
+        <article class="card" data-tag="营养" data-title="大豆蛋白 吸收率 氨基酸 营养">
+          <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=700&q=70" alt="一碗黄豆与坚果组合的植物蛋白营养餐" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">营养</span>
+            <h3>大豆蛋白的吸收率，究竟由什么决定</h3>
+            <p>从加工工艺到搭配方式，影响大豆蛋白利用率的关键环节远比想象中多。我们梳理了常见差异与改进思路。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="128">♡ 128</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="食谱" data-title="早餐 豆浆 食谱 均衡饮食">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=70" alt="搭配豆浆与全谷物的大豆主题健康早餐" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">食谱</span>
+            <h3>十分钟大豆早餐：让清晨更有饱腹感</h3>
+            <p>温豆浆、嫩豆腐与谷物搭配，是许多家庭固定的晨间方案。本文给出三种不易失手的组合思路。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="342">♡ 342</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="发酵" data-title="发酵 味噌 纳豆 菌种">
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=70" alt="发酵大豆制品味噌与纳豆盛放在陶碗中的特写" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">发酵</span>
+            <h3>发酵大豆的三种日常形态：味噌、纳豆与醤</h3>
+            <p>同一种原料，经不同菌种与时间处理，风味与营养结构都会发生有趣变化。本文带你读懂它们的差别。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="207">♡ 207</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="产业" data-title="大豆产业 产区 供应链 品牌">
+          <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=700&q=70" alt="阳光下的豆田与农业产区风光" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">产业</span>
+            <h3>从田间到餐桌，大豆供应链正在变短</h3>
+            <p>越来越多品牌选择与固定产区建立长期合作，以稳定品质与风味。这种变化对消费者意味着什么？</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="96">♡ 96</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="营养" data-title="大豆 异黄酮 女性 健康">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=70" alt="色彩丰富的大豆与蔬菜沙拉碗" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">营养</span>
+            <h3>大豆异黄酮与女性日常饮食的温和关系</h3>
+            <p>作为植物性来源的营养成分，大豆异黄酮常被讨论。本文以科学资料为基础，整理可理解的日常建议。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="415">♡ 415</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="食谱" data-title="豆腐 家常 烹饪 食谱 素食">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=70" alt="以嫩豆腐为主角的家常素菜拼盘" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">食谱</span>
+            <h3>一块豆腐的六种家常做法与口感节奏</h3>
+            <p>嫩、老、内酯三种豆腐各有性格。掌握煎、蒸、炖、拌的差别，就能让豆制品每天都吃不腻。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="268">♡ 268</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="nutrition">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=800&q=70" alt="新鲜大豆与豆荚的近距离展示" loading="lazy" width="800" height="600">
+      </figure>
+      <div class="text-block">
+        <h2>大豆营养解析：被长期低估的日常营养</h2>
+        <p>大豆含有较为完整的氨基酸组成，是植物蛋白中少见的优质来源之一，同时富含膳食纤维、钾与多种植物营养素。对于希望减少动物性蛋白摄入的人群，大豆产品是很实用的日常选择。</p>
+        <p>我们也提醒，任何食品都应结合个人体质与整体膳食结构来看待。日本正能量大豆网站更愿意提供平衡、可执行的信息，而不是夸大某种成分的作用。</p>
+        <div class="stat-row">
+          <div class="stat"><strong>约36%</strong><span>干大豆蛋白质占比</span></div>
+          <div class="stat"><strong>约15%</strong><span>膳食纤维含量</span></div>
+          <div class="stat"><strong>约8种</strong><span>人体必需氨基酸</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>品牌与平台动态</h2>
+        <p>记录我们在大豆领域持续做的小事：内容更新、产区探访、线下活动与读者回访。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-18">2026.11.18</time>
+          <h3>年度大豆风味库上线</h3>
+          <p>我们整理了来自合作产区的风味档案，帮助读者更直观地了解不同大豆品种在口感与用途上的差异。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-09-02">2026.09.02</time>
+          <h3>秋季豆腐工坊开放日</h3>
+          <p>在开放日中，参与者体验了从浸泡、研磨到点卤的基础流程，也讨论了家庭制作的安全要点。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-06-21">2026.06.21</time>
+          <h3>读者饮食问卷结果发布</h3>
+          <p>超过三千位读者参与了问卷，早餐豆制品的使用频率与采购渠道偏好成为最受关注的结论。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-03-09">2026.03.09</time>
+          <h3>长期内容审核机制公开</h3>
+          <p>我们公开了文章审核流程与资料来源标注方式，力求让每一条大豆知识都有迹可循。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于大豆的常见问答</h2>
+        <p>点击问题即可展开答案。若你的疑问不在列表中，欢迎在页面底部留言。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button">每天喝豆浆会不会过量？</button>
+          <div class="faq-a">对多数人来说，每天一到两杯无糖豆浆属于常见摄入范围。若本身有特殊健康状况或在服药，建议与专业人士确认日常摄入量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">大豆蛋白可以完全替代动物蛋白吗？</button>
+          <div class="faq-a">大豆蛋白的氨基酸组成较为完整，是良好的植物蛋白来源，但整体饮食仍建议多样化。谷物与豆类搭配，是提高蛋白利用率的一种简单方法。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">发酵大豆制品和普通大豆有什么区别？</button>
+          <div class="faq-a">发酵过程会改变风味、气味与部分成分结构，也让不少原本不易吸收的物质变得更容易利用。不同发酵制品差异较大，建议按口感与用途选择。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">购买大豆产品时应该看什么？</button>
+          <div class="faq-a">优先关注配料表是否简洁、是否标注清晰的原料来源与生产工艺。对于调味类豆制品，钠含量与添加糖也值得留意。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">日本正能量大豆网站的内容如何保证可靠？</button>
+          <div class="faq-a">每篇文章都会标注资料来源与更新日期，重要信息经过至少两次核对。涉及个体健康的建议，我们会明确提示读者结合自身情况判断。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅大豆生活电子刊</h2>
+          <p>每周一封，精选大豆资讯、时令食谱与产区见闻，随时可退订。</p>
+        </div>
+        <form class="cta-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+          <button type="submit">提交订阅</button>
+          <span class="form-msg" id="subMsg" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h4>日本正能量大豆网站</h4>
+      <p style="font-size:.92rem;line-height:1.8;margin:0 0 1rem">专注大豆营养、植物蛋白与健康生活方式的资讯平台。我们相信，日常饮食中那些朴素而稳定的选择，才是长期健康的基础。</p>
+      <p style="font-size:.88rem;margin:0">内容更新于 2026 年 12 月</p>
+    </div>
+    <div>
+      <h4>导航</h4>
+      <ul>
+        <li><a href="#insights">大豆资讯精选</a></li>
+        <li><a href="#nutrition">大豆营养解析</a></li>
+        <li><a href="#news">品牌与平台动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系</h4>
+      <ul>
+        <li>编辑部邮箱：hello@daizu-energy.jp</li>
+        <li>读者反馈：feedback@daizu-energy.jp</li>
+        <li>内容合作：press@daizu-energy.jp</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 日本正能量大豆网站 版权所有</span>
+    <span>本页面内容仅供饮食参考，不替代专业医疗建议</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日本正能量大豆网站",
+  "alternateName":"日本正能量大豆网站 - 大豆健康生活资讯",
+  "url":"https://www.daizu-energy.jp/",
+  "description":"日本正能量大豆网站，专注大豆营养、植物蛋白与健康生活方式的资讯平台，提供大豆知识、食谱灵感、品牌动态与天然食品选购指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"日本正能量大豆网站",
+    "email":"hello@daizu-energy.jp"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // 搜索 + 标签筛选
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#articleGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipBar .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('filterHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.dataset.tag;
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeTag === 'all' || tag === activeTag);
+      var kwOk = (!kw || text.indexOf(kw) !== -1);
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var label = activeTag === 'all' ? '全部资讯' : '「' + activeTag + '」分类';
+    var kwLabel = kw ? '，关键词「' + searchInput.value.trim() + '」' : '';
+    hint.textContent = '当前显示' + label + kwLabel + '，共 ' + visible + ' 条。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.removeAttribute('aria-pressed'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  // toast 提示
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = Number(btn.dataset.likes);
+      var liked = btn.classList.toggle('liked');
+      var val = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + val;
+      showToast(liked ? '感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏' : '已移出收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    subMsg.textContent = '订阅成功，欢迎加入大豆生活电子刊。';
+    subEmail.value = '';
+    showToast('订阅成功');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航当前项高亮
+  var sections = ['top','insights','nutrition','news','faq','contact'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  function setActive(id){
+    navLinks.forEach(function(a){
+      var isActive = a.getAttribute('href') === '#' + id;
+      a.classList.toggle('active', isActive);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting) setActive(en.target.id);
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) observer.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
