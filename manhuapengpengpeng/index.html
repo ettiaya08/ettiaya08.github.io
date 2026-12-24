@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漫画砰砰砰免费观看_砰砰砰漫画在线追更_免费漫画平台推荐</title>
+<meta name="description" content="漫画砰砰砰免费观看专题站，汇集砰砰砰漫画在线追更入口、免费漫画平台推荐与阅读攻略，高清画质流畅加载，随时随地畅读热门连载。">
+<meta name="keywords" content="漫画砰砰砰免费观看,砰砰砰漫画在线追更,免费漫画平台,漫画阅读攻略">
+<meta property="og:title" content="漫画砰砰砰免费观看_砰砰砰漫画在线追更">
+<meta property="og:description" content="砰砰砰漫画免费观看入口与在线追更攻略，高清流畅，移动端优化阅读体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-deep:#3b22c9;
+  --accent:#ff5f7e;
+  --accent-soft:#ffe3e9;
+  --ink:#1d1b3a;
+  --ink-soft:#4d4a6b;
+  --line:#e3e0f5;
+  --bg:#f6f5ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(59,34,201,.10);
+  --font:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px;}
+p{margin:0 0 1em;}
+ul{margin:0;padding-left:1.2em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--ink);white-space:nowrap;}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:900;
+  box-shadow:0 6px 14px rgba(91,61,245,.35);
+}
+.nav-links{display:flex;gap:.2rem;align-items:center;list-style:none;padding:0;margin:0;}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#efeaff;color:var(--brand-deep);}
+.nav-links a[aria-current="true"]{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-deep);}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 380px at 88% -10%,rgba(255,95,126,.16),transparent 60%),
+    radial-gradient(700px 340px at 5% 10%,rgba(91,61,245,.14),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,#f6f5ff 100%);
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#c42245;border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;font-weight:700;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);font-weight:900;}
+.hero h1 em{font-style:normal;color:var(--brand-deep);}
+.hero-lead{color:var(--ink-soft);font-size:1.02rem;max-width:46ch;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  border-radius:999px;padding:.75rem 1.5rem;font-size:.96rem;font-weight:700;
+  font-family:inherit;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,61,245,.32);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1.5px solid var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{font-size:.86rem;color:var(--ink-soft);}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-deep);font-weight:900;}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1.2rem .9rem;
+  background:linear-gradient(transparent,rgba(29,27,58,.82));
+  color:#fff;font-size:.85rem;
+}
+
+/* ---------- 通用区块 ---------- */
+.section{padding:3.4rem 0;}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.section-kicker{
+  font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:800;margin-bottom:.4rem;display:block;
+}
+.section h2{font-size:clamp(1.35rem,2.6vw,1.95rem);font-weight:900;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt{background:#fff;}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfc7ff;}
+.card-thumb{position:relative;overflow:hidden;}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease;}
+.card:hover .card-thumb img{transform:scale(1.05);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-deep);font-size:.74rem;font-weight:800;border-radius:999px;
+  padding:.22rem .6rem;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;font-size:.82rem;color:#7a7797;
+}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:all .2s;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c42245;}
+
+/* ---------- 筛选/搜索 ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.6rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  flex:1;min-width:0;border:1.5px solid var(--line);border-radius:999px;
+  padding:.6rem 1rem;font-size:.92rem;font-family:inherit;color:var(--ink);
+  background:#faf9ff;transition:border-color .2s;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;background:#fff;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-hint{font-size:.85rem;color:#7a7797;margin:0 0 1rem;}
+.no-result{
+  display:none;padding:2rem 1rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- 特色双栏 ---------- */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:3/2;object-fit:cover;width:100%;}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem;}
+.feature-list li{
+  display:flex;gap:.8rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.9rem 1rem;
+}
+.feature-list .dot{
+  flex:none;width:30px;height:30px;border-radius:9px;background:#efeaff;
+  color:var(--brand-deep);display:grid;place-items:center;font-weight:900;font-size:.9rem;
+}
+.feature-list strong{display:block;font-size:.96rem;}
+.feature-list span{font-size:.88rem;color:var(--ink-soft);}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:#faf9ff;}
+.faq-q .ind{flex:none;width:26px;height:26px;border-radius:50%;background:#efeaff;color:var(--brand-deep);display:grid;place-items:center;font-weight:900;transition:transform .25s;}
+.faq-item.open .faq-q .ind{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* ---------- 文章列表 ---------- */
+.article-list{display:grid;gap:1rem;}
+.article-row{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;transition:box-shadow .25s,transform .25s;
+}
+.article-row:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.article-row img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+.article-row h3{font-size:1.02rem;margin:0 0 .3rem;}
+.article-row p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+.article-row .meta{font-size:.78rem;color:#7a7797;margin-top:.35rem;display:block;}
+
+/* ---------- 精选榜 ---------- */
+.rank{list-style:none;padding:0;margin:0;display:grid;gap:.8rem;counter-reset:rk;}
+.rank li{
+  counter-increment:rk;display:flex;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;
+  transition:border-color .2s,transform .2s;
+}
+.rank li:hover{border-color:#cfc7ff;transform:translateX(4px);}
+.rank li::before{
+  content:counter(rk);flex:none;width:34px;height:34px;border-radius:10px;
+  display:grid;place-items:center;font-weight:900;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.rank strong{display:block;font-size:.96rem;}
+.rank span{font-size:.86rem;color:var(--ink-soft);}
+
+/* ---------- 海报横幅 ---------- */
+.poster{
+  position:relative;border-radius:22px;overflow:hidden;
+  background:linear-gradient(120deg,#2a1e86,#5b3df5 55%,#ff5f7e);
+  color:#fff;padding:2.6rem 2rem;display:grid;gap:1rem;
+}
+.poster h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.9rem);margin:0;}
+.poster p{color:rgba(255,255,255,.9);max-width:60ch;margin:0;font-size:.95rem;}
+.poster-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:.4rem;}
+.poster .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45);}
+.poster .btn-ghost:hover{background:#fff;color:var(--brand-deep);}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#1d1b3a;color:#cfcbe8;padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer p{font-size:.88rem;color:#a9a5c9;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem;}
+.site-footer a{color:#cfcbe8;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8f8bb0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- 浮动控件 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);
+  background:#1d1b3a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(91,61,245,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .nav-toggle{display:inline-block;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 5vw 1rem;box-shadow:0 14px 24px rgba(29,27,58,.12);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .8rem;}
+  .section{padding:2.6rem 0;}
+  .split{grid-template-columns:1fr;}
+  .article-row{grid-template-columns:110px 1fr;gap:.85rem;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (max-width:560px){
+  .grid-3,.grid-4{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .poster{padding:1.9rem 1.2rem;}
+  .article-row{grid-template-columns:1fr;}
+  .article-row img{aspect-ratio:16/9;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"漫画砰砰砰免费观看",
+  "alternateName":"砰砰砰漫画在线追更",
+  "url":"https://www.pengpengpeng-comic.example/",
+  "description":"漫画砰砰砰免费观看专题站，提供砰砰砰漫画在线追更入口、免费漫画平台推荐与阅读攻略，覆盖悬疑、热血、恋爱、治愈等热门题材。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"砰砰砰漫画阅读指南",
+    "logo":"https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=200&q=60"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="漫画砰砰砰免费观看首页">
+      <span class="logo-mark" aria-hidden="true">砰</span>
+      <span>漫画砰砰砰免费观看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#channels">追更频道</a></li>
+        <li><a href="#guide">观看攻略</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">漫讯</a></li>
+        <li><a href="#rank">精选榜</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">◆ 2026 冬季追更专题</span>
+        <h1>漫画砰砰砰<em>免费观看</em>，在线追更不走弯路</h1>
+        <p class="hero-lead">从入口选择、章节节奏到画质设置，这里把「漫画砰砰砰免费观看」的每一步都整理清楚。无论你想补完旧章，还是守着每周更新，都能在下面找到对口频道与实用建议。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#channels">进入追更频道</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong>收录连载专题</div>
+          <div><strong>48</strong>条阅读攻略</div>
+          <div><strong>每周</strong>更新热点漫讯</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1596495578065-6e0763fa1178?w=900&q=70" alt="彩色漫画书页堆叠，用于漫画砰砰砰免费观看专题配图" loading="eager">
+        <figcaption>翻开第一页之前，先把追更路径选对——这是「漫画砰砰砰免费观看」最省时间的一步。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 追更频道 -->
+  <section class="section alt" id="channels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Channels</span>
+        <h2>砰砰砰漫画在线追更频道</h2>
+        <p>按题材与更新节奏分类整理，搜索框支持关键词实时过滤，标签可切换筛选。点一下喜欢，看看有多少人和你追同一部。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索题材或标题，如：热血 / 恋爱" aria-label="搜索追更频道">
+        </div>
+        <div class="chips" id="chips">
+          <button class="chip active" type="button" data-cat="all">全部</button>
+          <button class="chip" type="button" data-cat="热血">热血</button>
+          <button class="chip" type="button" data-cat="恋爱">恋爱</button>
+          <button class="chip" type="button" data-cat="悬疑">悬疑</button>
+          <button class="chip" type="button" data-cat="治愈">治愈</button>
+        </div>
+      </div>
+
+      <p class="result-hint" id="resultHint">共 6 个频道，全部显示中。</p>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="热血" data-title="砰焰拳魂 热血连载">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=600&q=70" alt="砰焰拳魂热血漫画频道封面，少年角色作战斗姿态" loading="lazy">
+            <span class="card-badge">热血 · 周五更新</span>
+          </div>
+          <div class="card-body">
+            <h3>砰焰拳魂</h3>
+            <p>擂台线一路推进的少年格斗漫画，章节节奏快，适合练级式补完。免费观看入口集中在频道页顶部，翻页后自动续接下一话。</p>
+            <div class="card-meta">
+              <span>已追更 1280 人</span>
+              <button class="like-btn" type="button" data-base="1280">♡ 喜欢</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="恋爱" data-title="三格心跳 恋爱日常">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600&q=70" alt="三格心跳恋爱日常漫画频道封面，柔和色调双人场景" loading="lazy">
+            <span class="card-badge">恋爱 · 周三更新</span>
+          </div>
+          <div class="card-body">
+            <h3>三格心跳</h3>
+            <p>短篇连缀的校园恋爱，一话一个心动瞬间。适合碎片时间读，通勤路上两三分钟看完一周更新。</p>
+            <div class="card-meta">
+              <span>已追更 2046 人</span>
+              <button class="like-btn" type="button" data-base="2046">♡ 喜欢</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="砰砰回响 悬疑推理">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&q=70" alt="砰砰回响悬疑漫画频道封面，暗色调人物背影" loading="lazy">
+            <span class="card-badge">悬疑 · 双周更新</span>
+          </div>
+          <div class="card-body">
+            <h3>砰砰回响</h3>
+            <p>以声音为线索的推理漫画，台词密度高，建议在大屏上观看以免漏掉对话框里的小字。</p>
+            <div class="card-meta">
+              <span>已追更 973 人</span>
+              <button class="like-btn" type="button" data-base="973">♡ 喜欢</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈" data-title="小镇慢拍 治愈生活">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?w=600&q=70" alt="小镇慢拍治愈漫画频道封面，海边小镇清晨光线" loading="lazy">
+            <span class="card-badge">治愈 · 周日更新</span>
+          </div>
+          <div class="card-body">
+            <h3>小镇慢拍</h3>
+            <p>没有大事件的日常系，画风留白多，适合睡前读两话。频道内提供合辑模式，可连续追更不被打断。</p>
+            <div class="card-meta">
+              <span>已追更 1567 人</span>
+              <button class="like-btn" type="button" data-base="1567">♡ 喜欢</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="热血" data-title="铁轨之上 热血运动">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600&q=70" alt="铁轨之上热血运动漫画频道封面，奔跑中的群像" loading="lazy">
+            <span class="card-badge">热血 · 周二更新</span>
+          </div>
+          <div class="card-body">
+            <h3>铁轨之上</h3>
+            <p>长跑题材群像剧，分镜对速度感处理得很好。跨设备阅读时记得开启横向翻页，运动画面更完整。</p>
+            <div class="card-meta">
+              <span>已追更 1102 人</span>
+              <button class="like-btn" type="button" data-base="1102">♡ 喜欢</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="恋爱" data-title="晚风来信 恋爱治愈">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&q=70" alt="晚风来信恋爱治愈漫画频道封面，书页与暖光" loading="lazy">
+            <span class="card-badge">恋爱 · 周六更新</span>
+          </div>
+          <div class="card-body">
+            <h3>晚风来信</h3>
+            <p>书信体的慢热恋爱故事，每话都附一页插画彩图，收藏价值高。适合搭配治愈系一起订阅。</p>
+            <div class="card-meta">
+              <span>已追更 1894 人</span>
+              <button class="like-btn" type="button" data-base="1894">♡ 喜欢</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有匹配的频道，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <!-- 观看攻略 -->
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Guide</span>
+        <h2>漫画砰砰砰免费观看的五步攻略</h2>
+        <p>同样的内容，不同的设备、网络与设置，阅读体验差别很大。下面五步覆盖了从入口到画质、从补番到追更的完整链路。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517971129774-8a2b38fa128e?w=900&q=70" alt="手机与平板并排阅读漫画的示意场景，对应漫画砰砰砰免费观看攻略" loading="lazy">
+          <figcaption style="padding-top:.7rem;font-size:.85rem;color:#6d6a8c;">设备选择决定了翻页节奏，也影响长时间阅读的舒适度。</figcaption>
+        </figure>
+        <div>
+          <ul class="feature-list">
+            <li>
+              <span class="dot">1</span>
+              <div><strong>先确认入口是否稳定</strong><span>免费观看入口常因更新调整而变动，建议固定一个可用的频道页并加入书签，避免每次重新搜索。</span></div>
+            </li>
+            <li>
+              <span class="dot">2</span>
+              <div><strong>补齐章节顺序再开追</strong><span>多数作品章节号连续，但合辑合并后容易出现跳号。先看目录确认起点，再决定从第几话补起。</span></div>
+            </li>
+            <li>
+              <span class="dot">3</span>
+              <div><strong>按网络调节画质</strong><span>弱网下优先选择标准画质，保证翻页连贯；稳定网络再切到高清，能看清细小的拟声字与背景设定。</span></div>
+            </li>
+            <li>
+              <span class="dot">4</span>
+              <div><strong>开启横向翻页</strong><span>条漫与页漫的翻页逻辑不同。页漫开启横向翻页后，跨页大图才会完整呈现，战斗场景不易被裁断。</span></div>
+            </li>
+            <li>
+              <span class="dot">5</span>
+              <div><strong>固定追更提醒</strong><span>把更新日写进日历，比反复刷页面更省心。多数频道每周固定一到两天更新，双周更作品建议设两条提醒。</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:2rem;">
+        <article class="card">
+          <div class="card-body">
+            <h3>移动端阅读的页面设置</h3>
+            <p>手机端占据大多数阅读时长。把系统字号与浏览器缩放分开调整，避免对话框被挤压；开启深色模式后，夜间阅读的眩光明显下降，连续看几十话也不容易疲劳。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>番外篇与正篇的先后顺序</h3>
+            <p>番外常被放在正篇之前，容易造成剧情误读。建议先按正篇顺序推进，等主线告一段落再回看番外，人物动机与时间线会更清晰。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>长篇连载的追更节奏</h3>
+            <p>超过两百话的作品，一口气连读容易记混支线。可以每三十话做一次回看，把关键人物与伏笔列成一条简单时间线，阅读体验会顺畅很多。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">FAQ</span>
+        <h2>漫画砰砰砰免费观看常见问题</h2>
+        <p>点击问题即可展开答案。这些都是新读者最常遇到的几类疑问，答案整理自近期高频提问。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">漫画砰砰砰免费观看需要注册账号吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>浏览章节本身不需要注册。注册的主要价值在于同步追更列表与阅读进度，换设备时不至于重新找章节。如果只是临时补番，直接阅读即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么画面加载得比较慢？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数情况下是画质与网络带宽不匹配。建议先切到标准画质确认是否流畅，再逐步提高。另外，浏览器同时打开的标签页过多也会占用内存，影响长图渲染速度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在线追更和离线阅读有什么区别？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在线追更适合固定网络环境下快速跟进新话；离线缓存则适合通勤与飞行场景。需要注意的是，缓存内容通常随客户端更新而清理，不宜作为长期保存手段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">频道里的更新日会变化吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。作者调整工作量、节假日或合刊期都可能造成更新日顺延。频道徽章上标注的是常规节奏，遇到调整时以篇章目录的最新话数为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到上一次读到哪一话？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>登录后阅读进度会自动记录。若未登录，可以在浏览器书签中为当前话单独加一条备注，或在纸面上记下话数与页码，两种方式都足够可靠。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 漫讯 -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">News</span>
+        <h2>近期漫讯与快评</h2>
+        <p>围绕砰砰砰漫画在线追更生态的观察与点评，涵盖更新节奏、题材趋势与阅读工具变化。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-row">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=400&q=70" alt="桌面上的笔记本与漫画稿，对应漫画更新节奏漫讯配图" loading="lazy">
+          <div>
+            <h3>冬季档更新节奏集体前移，追更党该怎么排时间</h3>
+            <p>本周多个频道把更新时间从深夜提前到傍晚，通勤时段就能看到新话。对追更党来说，固定提醒比刷新页面更有效。</p>
+            <span class="meta">2026-12-01 · 漫讯观察</span>
+          </div>
+        </article>
+        <article class="article-row">
+          <img src="https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=400&q=70" alt="摊开的书本与笔，对应悬疑漫画题材走向漫讯配图" loading="lazy">
+          <div>
+            <h3>悬疑题材回暖：对话密度上升，字小不等于难读</h3>
+            <p>近三个月悬疑类频道的对话框字号普遍加大，说明制作端在照顾手机端阅读。对读者而言，横屏阅读仍是更稳的选择。</p>
+            <span class="meta">2026-11-27 · 题材快评</span>
+          </div>
+        </article>
+        <article class="article-row">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=400&q=70" alt="平板电脑展示漫画页面，对应阅读工具变化漫讯配图" loading="lazy">
+          <div>
+            <h3>平板端翻页体验升级，跨页大图终于完整了</h3>
+            <p>横向翻页在多个频道的默认设置中被打开，跨页战斗场景的裁切问题明显减少，这一点对画面依赖度高的热血题材尤为关键。</p>
+            <span class="meta">2026-11-21 · 工具观察</span>
+          </div>
+        </article>
+        <article class="article-row">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=400&q=70" alt="书架与漫画合集，对应连载合辑整理漫讯配图" loading="lazy">
+          <div>
+            <h3>合辑整理成为常态，跳号问题正在被修复</h3>
+            <p>编辑部对旧章合并后的编号做了统一校订，补番读者不必再手动核对章节顺序，这一点对长篇作品尤其友好。</p>
+            <span class="meta">2026-11-15 · 结构说明</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选榜 -->
+  <section class="section alt" id="rank">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Ranking</span>
+        <h2>本周砰砰砰漫画阅读精选榜</h2>
+        <p>综合追更人数、更新稳定性与阅读体验整理的推荐顺序，供新读者快速入门。</p>
+      </div>
+      <div class="grid" style="grid-template-columns:1fr;">
+        <ol class="rank">
+          <li><div><strong>三格心跳</strong><span>恋爱日常榜首，短篇节奏，最适合碎片时间阅读。</span></div></li>
+          <li><div><strong>晚风来信</strong><span>书信体慢热剧情，附带彩页插画，收藏指数最高。</span></div></li>
+          <li><div><strong>小镇慢拍</strong><span>治愈系常青作品，合辑模式连续追更体验最佳。</span></div></li>
+          <li><div><strong>砰焰拳魂</strong><span>热血格斗代表作，擂台线推进紧凑，适合练级式补番。</span></div></li>
+          <li><div><strong>铁轨之上</strong><span>运动群像剧，速度感分镜表现突出，横屏观看更完整。</span></div></li>
+          <li><div><strong>砰砰回响</strong><span>悬疑推理黑马，台词密度高，建议大屏细读。</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行动区 -->
+  <section class="section">
+    <div class="wrap">
+      <div class="poster">
+        <h2>把追更这件事，交给一份清晰的清单</h2>
+        <p>「漫画砰砰砰免费观看」不是一次性的动作，而是一套可持续的阅读习惯。收藏本页，按题材订阅频道，设定更新提醒，你会发现追更从来不需要反复搜索。</p>
+        <div class="poster-actions">
+          <a class="btn btn-ghost" href="#channels">回看追更频道</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给同好</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>漫画砰砰砰免费观看</h3>
+        <p>专注于砰砰砰漫画在线追更路径、免费漫画平台选择与阅读体验优化的中文专题站，内容覆盖题材解析、追更节奏与工具使用建议。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#channels">追更频道</a></li>
+          <li><a href="#guide">观看攻略</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">漫讯快评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材频道</h3>
+        <ul>
+          <li><a href="#channels">热血格斗</a></li>
+          <li><a href="#channels">恋爱日常</a></li>
+          <li><a href="#channels">悬疑推理</a></li>
+          <li><a href="#channels">治愈生活</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li>建议开启横向翻页</li>
+          <li>弱网优先标准画质</li>
+          <li>夜间使用深色模式</li>
+          <li>追更时间写入日历</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 漫画砰砰砰免费观看 · 阅读指南专题</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var navLinks = document.getElementById("navLinks");
+  navToggle.addEventListener("click", function(){
+    var open = navLinks.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "收起" : "菜单";
+  });
+  navLinks.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "菜单";
+    }
+  });
+
+  /* 2. Toast 提示 */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* 3. 复制链接 */
+  document.getElementById("copyLink").addEventListener("click", function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast("本页链接已复制");
+      }).catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand("copy"); showToast("本页链接已复制"); }
+    catch(err){ showToast("复制失败，请手动复制地址栏链接"); }
+    document.body.removeChild(ta);
+  }
+
+  /* 4. 分享提示 */
+  document.getElementById("shareBtn").addEventListener("click", function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).catch(function(){});
+    } else {
+      showToast("已准备分享，可复制本页链接发送给同好");
+    }
+  });
+
+  /* 5. 点赞数字变化 */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var liked = btn.classList.toggle("liked");
+      var base = parseInt(btn.dataset.base, 10) || 0;
+      if(liked){
+        btn.textContent = "♥ 已喜欢 " + (base + 1);
+      } else {
+        btn.textContent = "♡ 喜欢";
+      }
+      var meta = btn.closest(".card-meta");
+      if(meta){
+        var span = meta.querySelector("span");
+        if(span) span.textContent = "已追更 " + (liked ? base + 1 : base) + " 人";
+      }
+    });
+  });
+
+  /* 6. 标签筛选 + 搜索过滤 */
+  var searchInput = document.getElementById("searchInput");
+  var chips = document.querySelectorAll("#chips .chip");
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var resultHint = document.getElementById("resultHint");
+  var noResult = document.getElementById("noResult");
+  var currentCat = "all";
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.dataset.cat || "";
+      var title = (card.dataset.title || "").toLowerCase();
+      var text = (card.textContent || "").toLowerCase();
+      var matchCat = (currentCat === "all") || (cat === currentCat);
+      var matchKw = kw === "" || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? "block" : "none";
+    resultHint.textContent = "共 " + cards.length + " 个频道，当前显示 " + visible + " 个。";
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.classList.remove("active"); });
+      chip.classList.add("active");
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener("input", applyFilter);
+
+  /* 7. FAQ 展开折叠 */
+  var faqItems = document.querySelectorAll("#faqList .faq-item");
+  faqItems.forEach(function(item){
+    var q = item.querySelector(".faq-q");
+    q.addEventListener("click", function(){
+      var isOpen = item.classList.contains("open");
+      faqItems.forEach(function(i){
+        i.classList.remove("open");
+        i.querySelector(".faq-q").setAttribute("aria-expanded","false");
+      });
+      if(!isOpen){
+        item.classList.add("open");
+        q.setAttribute("aria-expanded","true");
+      }
+    });
+  });
+
+  /* 8. 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 480){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top: 0, behavior: "smooth"});
+  });
+
+  /* 9. 导航当前项高亮 */
+  var sections = document.querySelectorAll("main section[id]");
+  var navAnchors = document.querySelectorAll("#navLinks a");
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navAnchors.forEach(function(a){
+            if(a.getAttribute("href") === "#" + id){
+              a.setAttribute("aria-current","true");
+            } else {
+              a.removeAttribute("aria-current");
+            }
+          });
+        }
+      });
+    }, {rootMargin: "-45% 0px -50% 0px"});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
